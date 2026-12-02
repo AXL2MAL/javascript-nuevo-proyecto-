@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fafafd" />
+    <title>Sistema de diseño · JavaScript Elocuente</title>
+  </head>
+  <body>
+    <header class="bar">
+      <div class="shell nav">
+        <a class="brand" href="#sistema"
+          ><b>JS<span>.</span></b
+          >JavaScript Elocuente</a
+        >
+        <nav aria-label="Principal">
+          <a class="current" href="#sistema">Sistema</a
+          ><a href="#laboratorio">Laboratorio</a
+          ><a href="#componentes">Componentes</a>
+        </nav>
+        <span class="version">v1.0</span>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="sistema" class="hero">
+        <div class="intro">
+          <div class="eyebrow"><i></i> APPLE STYLE LEARNING</div>
+          <h1>Sistema de diseño<span>.</span></h1>
+          <p>
+            La identidad visual de JavaScript Elocuente.<br />Forma, interacción
+            y movimiento en un mismo lenguaje.
+          </p>
+          <a class="jump" href="#componentes"
+            >Explorar componentes <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div id="sculpture" aria-hidden="true"></div>
+      </section>
+      <section id="laboratorio" class="lab">
+        <div class="lab-head">
+          <div class="lab-title">
+            <div class="lab-icon" aria-hidden="true">∿</div>
+            <div>
+              <div class="eyebrow">MOTION LAB</div>
+              <h2>Laboratorio de movimiento</h2>
+            </div>
+          </div>
+          <span class="live"><i></i> Simulación interactiva</span>
+        </div>
+        <div class="lab-body">
+          <div class="scope">
+            <div class="plot-top">
+              <span>FORMA DE ONDA</span><span>SVG / 01</span>
+            </div>
+            <div id="plot"></div>
+            <div class="scale">
+              <span>0.0</span><span>0.25</span><span>0.50</span><span>0.75</span
+              ><span>1.0</span>
+            </div>
+          </div>
+          <div class="inspector">
+            <div class="eyebrow">INSPECTOR</div>
+            <h3>Onda armónica</h3>
+            <div class="switch">
+              <button aria-pressed="true" data-view="params">Parámetros</button
+              ><button aria-pressed="false" data-view="code">Código</button>
+            </div>
+            <div id="params">
+              <label for="amp"
+                >Amplitud <output id="ampOut" for="amp"></output></label
+              ><input
+                id="amp"
+                type="range"
+                min="10"
+                max="100"
+                value="70"
+              /><label for="freq"
+                >Frecuencia <output id="freqOut" for="freq"></output></label
+              ><input
+                id="freq"
+                type="range"
+                step=".1"
+                min=".5"
+                max="3"
+                value="1.5"
+              />
+            </div>
+            <div id="code" hidden>
+              <pre></pre>
+              <button class="step">Siguiente paso →</button>
+            </div>
+          </div>
+        </div>
+        <div class="transport">
+          <button class="play" id="play"></button
+          ><button
+            class="reset"
+            id="reset"
+            aria-label="Reiniciar simulación"
+            title="Reiniciar"
+          >
+            ↺</button
+          ><span class="sep"></span><span class="time" id="time"></span
+          ><input
+            type="range"
+            id="seek"
+            min="0"
+            max="12000"
+            value="0"
+            aria-label="Posición de reproducción"
+          /><select aria-label="Velocidad de reproducción" id="speed">
+            <option value=".5">0.5×</option>
+            <option selected value="1">1×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select>
+        </div>
+      </section>
+      <section id="componentes">
+        <div class="section-head">
+          <div class="eyebrow"><i></i> BIBLIOTECA VISUAL</div>
+          <h2>Componentes del sistema<span>.</span></h2>
+        </div>
+        <div class="bento">
+          <article class="surface colors">
+            <h3>Paleta cromática</h3>
+            <div class="swatches"></div>
+          </article>
+          <article class="surface type">
+            <h3>Tipografía</h3>
+            <strong>Aa<span>.</span></strong>
+            <div>Inter Variable</div>
+          </article>
+          <article class="surface motion">
+            <h3>Curva de movimiento</h3>
+            <svg viewBox="0 0 200 65" aria-hidden="true">
+              <path
+                d="M0 60 C85 60 50 5 200 5"
+                fill="none"
+                stroke="#9b8ae7"
+                stroke-width="2"
+              />
+            </svg>
+            <div>Transición suave</div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="shell">
+      JavaScript Elocuente <span>Sistema de diseño · v1.0</span>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
